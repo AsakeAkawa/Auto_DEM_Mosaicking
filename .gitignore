@@ -1,0 +1,31 @@
+# Python / 字节码
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment / 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS / 系统文件
+.DS_Store
+Thumbs.db
+
+# Large data files - users download their own DEM tiles
+# 大型数据文件 - 用户自行下载 DEM 分幅
+*.img
+*.tif
+*.tiff
+*.ovr
+*.aux.xml
+
+# Temporary / 临时文件
+*.vrt
+temp_*
